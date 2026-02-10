@@ -1,0 +1,112 @@
+[
+  {
+    "id": "conv_001",
+    "date": "2026-01-15T10:30:00Z",
+    "category": "billing",
+    "sentiment": "negative",
+    "customer_id": "CUST_4521",
+    "customer_tier": "premium",
+    "issue_resolved": true,
+    "escalated": false,
+    "transcript": "Customer: Hi, I was charged twice for my January subscription. I see two charges of $99 on my credit card statement.\nAgent: I apologize for the inconvenience. Let me look into your account right away.\nAgent: I can see there was a duplicate charge due to a system error during our billing cycle update. I'm processing a refund for one of the charges now. You should see it in 3-5 business days.\nCustomer: Thank you, I appreciate the quick resolution."
+  },
+  {
+    "id": "conv_002",
+    "date": "2026-01-17T14:22:00Z",
+    "category": "shipping",
+    "sentiment": "negative",
+    "customer_id": "CUST_7823",
+    "customer_tier": "standard",
+    "issue_resolved": false,
+    "escalated": true,
+    "transcript": "Customer: Where is my package? The tracking hasn't updated in 5 days and it was supposed to arrive last week!\nAgent: I'm sorry for the delay. Let me check the tracking information for you.\nAgent: It appears the package is stuck at the distribution center. This sometimes happens during peak periods.\nCustomer: That's unacceptable. I paid for expedited shipping. I need this urgently for a work presentation!\nAgent: I understand your frustration. I'm escalating this to our shipping manager who will contact the carrier directly and get back to you within 2 hours.\nCustomer: Fine, but I expect compensation for this delay."
+  },
+  {
+    "id": "conv_003",
+    "date": "2026-01-18T09:15:00Z",
+    "category": "product_quality",
+    "sentiment": "negative",
+    "customer_id": "CUST_2341",
+    "customer_tier": "standard",
+    "issue_resolved": true,
+    "escalated": false,
+    "transcript": "Customer: The widget I received is defective. It stops working after 10 minutes.\nAgent: I'm sorry to hear that. Can you describe what happens when it stops working?\nCustomer: It just shuts off completely and won't turn back on until I unplug it and wait 30 minutes.\nAgent: That definitely sounds like a defect. I'm issuing a replacement right away with expedited shipping at no charge. You should receive it within 2 days.\nCustomer: Great, thank you! Do I need to return the defective one?\nAgent: Yes, I'll email you a prepaid return label. You can drop it off at any carrier location."
+  },
+  {
+    "id": "conv_004",
+    "date": "2026-01-19T16:45:00Z",
+    "category": "account_access",
+    "sentiment": "neutral",
+    "customer_id": "CUST_9012",
+    "customer_tier": "enterprise",
+    "issue_resolved": true,
+    "escalated": false,
+    "transcript": "Customer: I'm locked out of my account. I tried resetting my password but the email isn't coming through.\nAgent: I can help with that. Let me verify your identity first. Can you confirm the email address on file?\nCustomer: Yes, it's john.smith@company.com\nAgent: Thank you. I can see the password reset emails are going to your spam folder. I'm also resending a reset link to you now.\nCustomer: Got it! The new email just came through. I'm able to reset now.\nAgent: Perfect! Is there anything else I can help you with today?\nCustomer: No, that's all. Thanks!"
+  },
+  {
+    "id": "conv_005",
+    "date": "2026-01-20T11:30:00Z",
+    "category": "feature_request",
+    "sentiment": "positive",
+    "customer_id": "CUST_5567",
+    "customer_tier": "premium",
+    "issue_resolved": true,
+    "escalated": false,
+    "transcript": "Customer: I love your product! Is there any way to add dark mode? I use it a lot at night and the bright interface is hard on my eyes.\nAgent: Thank you for the positive feedback! Dark mode is actually on our roadmap for Q2 this year.\nCustomer: That's fantastic! Will existing customers get it automatically?\nAgent: Yes, it will be available to all users through a settings toggle. I've added your interest to our feature tracker to help prioritize it.\nCustomer: Awesome, looking forward to it!"
+  },
+  {
+    "id": "conv_006",
+    "date": "2026-01-21T13:20:00Z",
+    "category": "cancellation",
+    "sentiment": "negative",
+    "customer_id": "CUST_8834",
+    "customer_tier": "standard",
+    "issue_resolved": true,
+    "escalated": false,
+    "transcript": "Customer: I need to cancel my subscription. It's too expensive and I'm not using it enough to justify the cost.\nAgent: I'm sorry to hear you want to cancel. Would you be interested in our basic plan? It's $29/month instead of $99.\nCustomer: Hmm, I didn't know there was a cheaper option. What's the difference?\nAgent: The basic plan has all core features but doesn't include premium analytics and priority support. For most users, it's more than enough.\nCustomer: Actually, that sounds perfect. Can we switch me to that instead?\nAgent: Absolutely! I've downgraded your plan effective next billing cycle. You'll be charged $29 instead of $99.\nCustomer: Perfect, thank you for saving me some money!"
+  },
+  {
+    "id": "conv_007",
+    "date": "2026-01-22T10:05:00Z",
+    "category": "billing",
+    "sentiment": "negative",
+    "customer_id": "CUST_3421",
+    "customer_tier": "standard",
+    "issue_resolved": false,
+    "escalated": true,
+    "transcript": "Customer: I was charged after I canceled my subscription last month. This is the third time I'm calling about this!\nAgent: I sincerely apologize for this ongoing issue. Let me pull up your account history.\nAgent: I can see you canceled on December 15th, but there was a charge on January 1st. This should not have happened.\nCustomer: Exactly! And I was told last month this was fixed, but it happened again!\nAgent: I understand your frustration. I'm escalating this to our billing department supervisor and personally ensuring this is resolved. You will not be charged again, and I'm issuing a full refund plus a $50 credit for the inconvenience.\nCustomer: I better not see another charge, or I'm reporting this to my credit card company.\nAgent: That's completely understandable. You'll receive a confirmation email within the hour, and I'll follow up with you personally tomorrow."
+  },
+  {
+    "id": "conv_008",
+    "date": "2026-01-23T15:40:00Z",
+    "category": "technical_support",
+    "sentiment": "neutral",
+    "customer_id": "CUST_7712",
+    "customer_tier": "enterprise",
+    "issue_resolved": true,
+    "escalated": false,
+    "transcript": "Customer: The API integration isn't working. We're getting a 403 error when trying to authenticate.\nAgent: Let me help troubleshoot this. Can you confirm you're using the current API key from your dashboard?\nCustomer: Yes, I regenerated it this morning to be sure.\nAgent: And you're including it in the Authorization header as 'Bearer [your-key]'?\nCustomer: Oh wait... I was putting it directly without the 'Bearer' prefix. Let me try that.\nCustomer: That worked! Thank you, I should have read the documentation more carefully.\nAgent: No problem! That's a common mistake. Is there anything else you need help with?\nCustomer: No, we're good now. Thanks again!"
+  },
+  {
+    "id": "conv_009",
+    "date": "2026-01-24T09:30:00Z",
+    "category": "shipping",
+    "sentiment": "positive",
+    "customer_id": "CUST_9923",
+    "customer_tier": "premium",
+    "issue_resolved": true,
+    "escalated": false,
+    "transcript": "Customer: I just wanted to say thank you! My order arrived a day early and everything was packaged perfectly.\nAgent: That's wonderful to hear! We really appreciate you taking the time to let us know.\nCustomer: Your team has been consistently excellent. Keep up the great work!\nAgent: Thank you so much! I'll make sure to pass along your kind words to our warehouse and shipping teams."
+  },
+  {
+    "id": "conv_010",
+    "date": "2026-01-25T14:15:00Z",
+    "category": "billing",
+    "sentiment": "neutral",
+    "customer_id": "CUST_4455",
+    "customer_tier": "premium",
+    "issue_resolved": true,
+    "escalated": false,
+    "transcript": "Customer: Can you explain these charges on my bill? There are several line items I don't recognize.\nAgent: Of course! Let me break down your invoice for you.\nAgent: The base charge is $99 for your premium plan. Then there's a $15 charge for additional user seats, and $25 for extra storage beyond your plan's allocation.\nCustomer: Okay, that makes sense now. I added two team members last month and we did upload a lot of files.\nAgent: Exactly! Would you like me to email you a detailed breakdown for your records?\nCustomer: Yes please, that would be helpful.\nAgent: Sent! You should have it in your inbox now."
+  }
+]

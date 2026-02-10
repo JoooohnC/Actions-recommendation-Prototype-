@@ -1,0 +1,16 @@
+# Vercel Deployment Configuration for React Frontend
+
+# Build settings
+[build]
+  command = "npm run build"
+  publish = "build"
+
+# Environment variables (set these in Vercel dashboard)
+[build.environment]
+  REACT_APP_API_URL = "https://your-backend-url.onrender.com"
+
+# Rewrites for SPA
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

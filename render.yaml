@@ -1,0 +1,19 @@
+# Render Deployment Configuration for Python Backend
+# Place this in the root of your repository
+
+# Build Command
+build = "pip install -r backend/requirements.txt"
+
+# Start Command  
+start = "cd backend && uvicorn app:app --host 0.0.0.0 --port $PORT"
+
+# Environment
+[env]
+  PYTHON_VERSION = "3.11"
+  
+# Add these in Render dashboard as environment variables:
+# OPENAI_API_KEY=your-key-here
+# VECTOR_DB_PATH=./chroma_db
+# COLLECTION_NAME=conversations
+# EMBEDDING_MODEL=text-embedding-3-small
+# LLM_MODEL=gpt-4o-mini
